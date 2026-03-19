@@ -1,0 +1,11 @@
+TransactionID,TransactionAmt,ProductCD,card1,card2,card3,card4,addr1,P_emaildomain,R_emaildomain
+1000001,45.50,W,10409,111,150,visa,170,gmail.com,gmail.com
+1000002,1200.00,C,4272,111,150,visa,299,yahoo.com,anonymous.com
+1000003,15.00,H,12598,111,150,mastercard,315,outlook.com,yahoo.com
+1000004,250.75,W,1088,111,150,mastercard,472,gmail.com,hotmail.com
+1000005,85.20,S,4258,111,150,visa,120,yahoo.com,gmail.com
+1000006,21.50,W,1409,111,150,mastercard,299,gmail.com,gmail.com
+1000007,850.00,C,10409,111,150,visa,170,anonymous.com,anonymous.com
+1000008,12.50,H,4272,111,150,mastercard,315,gmail.com,outlook.com
+1000009,410.00,R,12598,111,150,visa,472,yahoo.com,hotmail.com
+1000010,25.00,W,1088,111,150,mastercard,120,outlook.com,gmail.com
